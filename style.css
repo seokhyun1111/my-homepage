@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #0d1117, #161b22);
+  color: #e6edf3;
+}
+
+/* 네비 */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+nav h1 {
+  color: #58a6ff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav a {
+  color: #c9d1d9;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #58a6ff;
+}
+
+/* 히어로 */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero h3 {
+  margin-top: 15px;
+  font-size: 24px;
+  color: #58a6ff;
+}
+
+.hero p {
+  margin-top: 25px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #c9d1d9;
+}
+
+/* 스킬 */
+.skills {
+  display: flex;
+  gap: 30px;
+  padding: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: #161b22;
+  padding: 40px 30px;
+  border-radius: 16px;
+  text-align: center;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card span {
+  font-size: 40px;
+}
+
+.card h3 {
+  margin-top: 20px;
+  color: #58a6ff;
+}
+
+.card p {
+  margin-top: 15px;
+  color: #c9d1d9;
+  line-height: 1.6;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(88,166,255,0.4);
+}
+
+/* 소개 */
+.about {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #58a6ff;
+}
+
+.about p {
+  max-width: 600px;
+  margin: auto;
+  line-height: 1.8;
+  color: #c9d1d9;
+}
+
+/* 푸터 */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 14px;
+  color: #8b949e;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .skills {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
